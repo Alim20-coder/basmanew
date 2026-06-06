@@ -1321,6 +1321,8 @@
         <button class="wfbtn" data-cat="hangar"><i class="fa-solid fa-warehouse"></i> هناجر</button>
         <button class="wfbtn" data-cat="panels"><i class="fa-solid fa-layer-group"></i> ساندويتش بانل</button>
         <button class="wfbtn" data-cat="shades"><i class="fa-solid fa-umbrella"></i> مظلات وسواتر</button>
+        <button class="wfbtn" data-cat="contracting"><i class="fa-solid fa-layer-group"></i> معماري تشطيبات وترميمات </button>
+
       </div>
       <div class="works-grid" id="worksGrid" data-aos="fade-up" data-aos-delay="100">
         <!-- Gallery Items will be injected via JS -->
@@ -1747,18 +1749,19 @@
     const workCategories = {
       hangar:   [41,42,43,44,45,46,47,48,49,50], // Assuming some old IDs map to hangars
       panels:   [30,31,32,33,34,35,36,37,38,39,40], // Assuming screens/panels
-      shades:   [1,2,3,4,5,6,7,8,9,11,12.13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29], // Assuming shades
+      shades:   [1,2,3,4,5,6,7,8,9,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29], // Assuming shades
+      contracting: [51,52,53,54,55,56,57,58], // Assuming contracting
     };
 
     const worksGrid = document.getElementById('worksGrid');
     
     // We will generate cards for images 1 through 86 as per original logic
-    for (let i = 1; i <= 70; i++) {
+    for (let i = 1; i <= 58; i++) {
       let cat = 'construction'; // Default
       if (workCategories.hangar.includes(i)) cat = 'hangar';
       if (workCategories.panels.includes(i)) cat = 'panels';
       if (workCategories.shades.includes(i)) cat = 'shades';
-
+      if (workCategories.contracting.includes(i)) cat = 'contracting';
       const card = document.createElement('a');
       // Using local path 'Css/i.jpeg' as requested
       const imgUrl = `Css/${i}.png`;
